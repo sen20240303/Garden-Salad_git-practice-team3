@@ -1,15 +1,28 @@
 @use "../../global" as *;
 
 .p-parallax {
-  background-image: url("../img/sp/parallax-img1-sp.webp");
   background-size: cover;
   background-position: center bottom;
   height: vw-sp(250);
 
   @include mq(pc) {
-    background-image: url("../img/parallax-img1.webp");
     background-attachment: fixed;
-    background-position: center bottom;
     height: min(vw(450), rm(450));
+  }
+}
+
+.p-parallax--1 {
+  background-image: url("../img/sp/parallax-img1-sp.webp");
+
+  @include mq(pc) {
+    background-image: url("../img/parallax-img1.webp");
+  }
+}
+
+.p-parallax--2 {
+  background-image: url("../img/sp/parallax-img2-sp.webp");
+
+  @include mq(pc) {
+    background-image: url("../img/parallax-img2.webp");
   }
 }

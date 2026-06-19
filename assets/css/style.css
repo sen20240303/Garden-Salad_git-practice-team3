@@ -1014,17 +1014,32 @@ select {
 }
 
 .p-parallax {
-  background-image: url("../img/sp/parallax-img1-sp.webp");
   background-size: cover;
   background-position: center bottom;
   height: 66.6666666667vw;
 }
 @media (min-width: 768px) {
   .p-parallax {
-    background-image: url("../img/parallax-img1.webp");
     background-attachment: fixed;
-    background-position: center bottom;
     height: min(31.25vw, 28.125rem);
+  }
+}
+
+.p-parallax--1 {
+  background-image: url("../img/sp/parallax-img1-sp.webp");
+}
+@media (min-width: 768px) {
+  .p-parallax--1 {
+    background-image: url("../img/parallax-img1.webp");
+  }
+}
+
+.p-parallax--2 {
+  background-image: url("../img/sp/parallax-img2-sp.webp");
+}
+@media (min-width: 768px) {
+  .p-parallax--2 {
+    background-image: url("../img/parallax-img2.webp");
   }
 }
 
