@@ -1014,31 +1014,18 @@ select {
 }
 
 .p-parallax {
-  position: relative;
-  height: 28.125rem;
-  overflow: hidden;
+  background-image: url("../img/sp/parallax-img1-sp.webp");
+  background-size: cover;
+  background-position: center bottom;
+  height: 66.6666666667vw;
 }
-@media screen and (max-width: 767px) {
+@media (min-width: 768px) {
   .p-parallax {
-    height: 15.625rem;
+    background-image: url("../img/parallax-img1.webp");
+    background-attachment: fixed;
+    background-position: center bottom;
+    height: min(31.25vw, 28.125rem);
   }
-}
-
-.p-parallax__bg {
-  position: absolute;
-  inset: 0;
-  overflow: hidden;
-}
-
-.p-parallax__img {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 130%;
-  object-fit: cover;
-  object-position: center bottom;
-  will-change: transform;
 }
 
 .inner {

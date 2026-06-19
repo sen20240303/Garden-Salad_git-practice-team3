@@ -1,28 +1,15 @@
 @use "../../global" as *;
 
 .p-parallax {
-  position: relative;
-  height: rm(450);
-  overflow: hidden;
+  background-image: url("../img/sp/parallax-img1-sp.webp");
+  background-size: cover;
+  background-position: center bottom;
+  height: vw-sp(250);
 
-  @include mq(sp) {
-    height: rm(250);
+  @include mq(pc) {
+    background-image: url("../img/parallax-img1.webp");
+    background-attachment: fixed;
+    background-position: center bottom;
+    height: min(vw(450), rm(450));
   }
-}
-
-.p-parallax__bg {
-  position: absolute;
-  inset: 0;
-  overflow: hidden;
-}
-
-.p-parallax__img {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 130%;
-  object-fit: cover;
-  object-position: center bottom;
-  will-change: transform;
 }
